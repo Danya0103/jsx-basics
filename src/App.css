@@ -1,0 +1,67 @@
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+/* Завдання 1: Заголовок */
+.title-box {
+  margin-bottom: 30px;
+  padding: 10px;
+}
+
+/* Завдання 2: Список завдань */
+.task-list {
+  list-style: none;
+  padding: 0;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 8px;
+  background-color: #f9f9f9;
+  border-radius: 8px; /* Округлені кути */
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.task-item:hover {
+  background-color: #f0f0f0;
+}
+
+.task-item.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.checkbox {
+  margin-right: 12px;
+}
+
+/* Завдання 3: Перемикач теми */
+.theme-section {
+  margin-top: 40px;
+  padding: 20px;
+  border-radius: 12px; /* Округлені кути */
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.theme-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: #007bff;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.theme-btn:hover {
+  background-color: #0056b3;
+}
